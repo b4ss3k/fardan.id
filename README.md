@@ -14,11 +14,12 @@ Buka http://localhost:8080. Atau buka `index.html` langsung di browser.
 
 ## Edit konten
 
-- `index.html`: beranda, positioning independent researcher and consultant, serta ringkasan karya.
+- `index.html`: beranda, profil peneliti, serta ringkasan karya.
 - `about.html`: biografi, detail pengalaman profesional, dan komunitas.
 - `research.html`: minat riset dan konteks doctoral research.
 - `work.html`: detail kontribusi pada proyek pilihan.
-- `consulting.html`: lingkup konsultasi, proses engagement, dan kontak.
+- `contact.html`: kontak umum tentang riset dan profil.
+- `consulting.html`: pengalihan untuk URL lama ke Selected Projects.
 - `styles.css`: tampilan dan pengaturan mobile.
 - `favicon.svg`: ikon situs.
 - `CNAME`: custom domain GitHub Pages.
